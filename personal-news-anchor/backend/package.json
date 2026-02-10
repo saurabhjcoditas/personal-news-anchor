@@ -1,0 +1,35 @@
+{
+  "name": "personal-news-anchor-backend",
+  "version": "1.0.0",
+  "description": "AI Newsroom Backend - Express + Sequelize + PostgreSQL + Vercel AI SDK",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "db:sync": "node src/seeders/sync.js",
+    "seed": "node src/seeders/sampleArticles.js"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^1.2.0",
+    "ai": "^4.1.0",
+    "axios": "^1.7.7",
+    "bcrypt": "^6.0.0",
+    "better-sqlite3": "^12.6.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.10.0",
+    "pg": "^8.12.0",
+    "pg-hstore": "^2.3.4",
+    "pgvector": "^0.2.0",
+    "sequelize": "^6.37.3",
+    "sqlite3": "^5.1.7",
+    "uuid": "^9.0.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
